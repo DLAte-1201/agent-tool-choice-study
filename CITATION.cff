@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: dataset
+title: "Every command parsed. Did it find the price?"
+message: "Please cite this version when using the observations or reporting the counts."
+authors:
+  - name: "ReSeorch.AI"
+    website: "https://reseorch-ai.com/"
+version: "1.0.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/DLAte-1201/agent-tool-choice-study"
+url: "https://github.com/DLAte-1201/agent-tool-choice-study/releases/tag/v1.0.0"
+abstract: "A paired local experiment on tool selection. Two small models each answer 32 prompts with and without a single-letter output grammar. Eight synthetic requests are repeated across menu layouts and instruction variants. The dataset records visible replies and finish reasons for 128 decisions."
+keywords:
+  - tool selection
+  - constrained decoding
+  - agent evaluation
+  - structured output

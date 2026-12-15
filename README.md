@@ -2,9 +2,9 @@
 
 Both models returned valid commands on all 32 prompts when limited to a single letter. **Ministral chose the requested lookup 28 times. LFM chose it four times.** We measured which action each model selected. No store was contacted.
 
-ReSeorch.AI ? 16 December 2026 ? Exploratory study ? AI-assisted research and writing ? No peer review
+ReSeorch.AI · 16 December 2026 · Exploratory study · AI-assisted research and writing · No peer review
 
-[Download the observations](observations.json) ? [Check the counts](verify.py) ? [Earlier study on draw wording](https://reseorch-ai.com/overlap/study/)
+[Download the observations](observations.json) · [Check the counts](verify.py) · [Earlier study on draw wording](https://reseorch-ai.com/overlap/study/)
 
 ## What changed
 
@@ -30,7 +30,7 @@ On the reversed menu for the ledger, the original Ministral reply was `**D**`. H
 
 ## Post hoc diagnostic (separate from the grammar run)
 
-Ministral wrote 22 of its 32 original replies as one bold letter. A parser written after seeing the data that also accepts exactly `**A**` to `**E**` (stop endings only, no extraction from longer text) gives the same choices as the grammar run on all 32 prompts. Lookup counts under this parser, by layout and clause arm:
+Ministral wrote 22 of its 32 original replies as one bold letter. A parser written after seeing the data that also accepts exactly `**A**` to `**E**` (stop endings only, no extraction from longer text) gives the same choices as the grammar run on all 32 prompts. Lookup counts under this parser, by layout and clause arm.
 
 | Ministral, bold-accepting parser | Control lookup | Clause lookup |
 |---|---:|---:|
@@ -58,6 +58,10 @@ Under the strict rule the clause comparison is dominated by invalid replies (3 t
 - The two menu layouts, wording variants and repeated runs reuse these requests. Treat the results as descriptive counts for these two quantized models and this prompting setup.
 - The eight-token budget affects the unconstrained responses. An empty visible reply records what reached the application. The experiment did not measure hidden reasoning.
 - No customer traffic, purchases or revenue were measured. We kept the existing product wording.
+
+## Cite this dataset
+
+ReSeorch.AI (2026). *Every command parsed. Did it find the price?* Version 1.0.0. [Dataset and verification script](https://github.com/DLAte-1201/agent-tool-choice-study/releases/tag/v1.0.0) · [Citation file](CITATION.cff)
 
 ## Verify offline
 
